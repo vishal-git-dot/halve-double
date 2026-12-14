@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" font-family="Caveat, 'Comic Sans MS', cursive">
+  <style>
+    .chalk{fill:#ece6d6}.dim{fill:#ece6d680}.yel{fill:#f1d77a}.pink{fill:#e6a9bb}
+    .row{opacity:0;animation:show 12s infinite}
+    .r1{animation-delay:0s}.r2{animation-delay:1.2s}.r3{animation-delay:2.4s}.r4{animation-delay:3.6s}.r5{animation-delay:4.8s}
+    @keyframes show{0%{opacity:0;transform:translateX(-12px)}6%,80%{opacity:1;transform:none}90%,100%{opacity:0}}
+    .float{animation:fl 6s ease-in-out infinite}
+    .f2{animation-delay:-2s}.f3{animation-delay:-4s}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .strike{stroke:#e6a9bb;stroke-width:3;stroke-dasharray:120;stroke-dashoffset:120;animation:st 12s infinite 4s}
+    @keyframes st{0%,5%{stroke-dashoffset:120}15%,80%{stroke-dashoffset:0}90%,100%{stroke-dashoffset:120}}
+    .tile{fill:none;stroke:#ece6d6;stroke-width:2}
+    .half{animation:mv 4s ease-in-out infinite}
+    @keyframes mv{0%,20%{transform:translate(60px,0)}50%{transform:translate(60px,40px)}80%,100%{transform:translate(0,40px)}}
+  </style>
+  <rect width="800" height="260" rx="18" fill="#1f2b26"/>
+  <rect x="0" y="244" width="800" height="16" fill="#6b5640"/>
+  <g class="dim" font-size="30">
+    <text x="660" y="60" class="float">÷2</text><text x="720" y="140" class="float f2">×2</text>
+    <text x="640" y="210" class="float f3">π</text><text x="40" y="225" class="float f2">∑</text>
+  </g>
+  <text x="40" y="55" font-size="44" class="chalk">Halve <tspan class="yel">&amp;</tspan> Double</text>
+  <g font-size="30">
+    <text x="50" y="100" class="row r1 chalk">13 × 24</text>
+    <text x="50" y="135" class="row r2 pink">6 × 48</text>
+    <line x1="45" y1="126" x2="150" y2="126" class="strike"/>
+    <text x="50" y="170" class="row r3 chalk">3 × 96</text>
+    <text x="50" y="205" class="row r4 chalk">1 × 192</text>
+    <text x="210" y="205" class="row r5 yel" font-size="36">24 + 96 + 192 = 312</text>
+  </g>
+  <g transform="translate(440 80)">
+    <rect width="60" height="40" class="tile"/>
+    <g class="half"><rect width="60" height="40" class="tile" stroke-dasharray="5 4"/></g>
+  </g>
+</svg>
